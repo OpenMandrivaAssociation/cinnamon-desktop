@@ -18,8 +18,8 @@
 
 Summary: Shared code among cinnamon-session, nemo, etc
 Name:    cinnamon-desktop
-Version: 6.8.1
-Release: 2
+Version: 6.8.2
+Release: 1
 License: GPLv2+ and LGPLv2+ add MIT
 Group:   Graphical desktop/Other
 URL:     https://github.com/linuxmint/cinnamon-desktop
